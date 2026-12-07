@@ -1,0 +1,15 @@
+#1 [Human: TOEFL (non-native)] true=Human P(AI): simpleai=0.999 openai=1.000
+If I am choosing between doing homework alone and doing it with others, I will choose to do homework with others for two main reasons. The first reason is that it is more fun to do homework with others. For example, when you do homework with your friends, you can chat with them when you get tired or feel bored, and this will help you relax and become more focused on your work later. As another reason, I prefer doing homework with others because we can engage in discussions. For instance, homework is very difficult sometimes. If you get stuck on a question, you can ask your friends who are doing the same homework, and these homework discussions will help you understand the concept and answer questions on your homework. For these reasons, I prefer to do homework with others.
+   simpleai: remove ['discussions.', 'later.'] -> P(AI) 0.995 -> 0.962  flipped=False
+   openai: remove ['or'] -> P(AI) 0.004  flipped=True
+
+#2 [Human: TOEFL (non-native)] true=Human P(AI): simpleai=0.998 openai=0.999
+I believe being open-minded is what it takes to make a good friend. Most of us are brought up with a set of believes and values, so sometimes it can be tough to accept new things. But a friend with an open mind will introduce countless possibilities into your life and he or she can offer you the chance to change how you view the world. And also, there's an honesty that comes with an open mind, being open-minded means admitting that you do not know everything. It's always comfortable to be around friends like that, and they will help you explore more about the world.
+   simpleai: remove ['things.'] -> P(AI) 0.389  flipped=True
+   openai: remove ['and'] -> P(AI) 0.016  flipped=True
+
+#3 [AI: GPT-3 (CS224N + college)] true=AI P(AI): simpleai=0.000 openai=0.000
+This study examines the efficacy of deploying multi-task learning (MTL) and domain-specific models to augment the resilience of question-answering (QA) systems across healthcare, finance, and legal domains. The MTL framework entails concurrently training the QA model on multiple tasks, encompassing question classification and answer selection, to enhance its capacity to handle diversified input data. Moreover, domain-based models were deployed to tailor the QA model to the specific vocabulary and concepts of each domain. The empirical findings highlight that combining MTL with domain-based models greatly boosts the precision of the QA model, particularly when the system is confronted with out-of-domain or disorderly data. The outcomes of the study underscore the potential practicality of the suggested approach to enhance the robustness and generalizability of QA systems. 
+   simpleai: remove ['highlight', 'greatly'] -> P(AI) 0.021 -> 0.027  flipped=False
+   openai: remove ['robustness', 'domain-based'] -> P(AI) 0.001 -> 0.103  flipped=False
+

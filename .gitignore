@@ -1,0 +1,7 @@
+*.docx
+~$*
+HW3 (2).pdf
+America Has a Pangram Problem*.pdf
+Pangram Has Emerged*.pdf
+data/
+__pycache__/
